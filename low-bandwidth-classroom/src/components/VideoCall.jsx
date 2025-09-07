@@ -26,7 +26,7 @@ const VideoCall = () => {
         localVideo.current.srcObject = stream;
         
         // Initialize socket connection
-        socketRef.current = io("http://localhost:5000");
+        socketRef.current = io("https://remoteclass.onrender.com");
         
         // Initialize peer connection
         pc.current = new RTCPeerConnection({
